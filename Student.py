@@ -33,14 +33,13 @@ class Student:
         else:
             print(f"Name: {self.name} | Marks: {self.marks} | Grade: {self.calculate_grade()}")
 
-# Extension: Pala students ah list la store pannu
 students = [
-    Student("Bindhu", 95),
-    Student("Priya", 82),
-    Student("Kavin", 65),
-    Student("Ram", 40),
-    Student("Divya", 120),  # Invalid - test ku
-    Student("Anu", "abc"),  # Invalid - test ku
+    Student("Ram", 95),
+    Student("Keerthi", 82),
+    Student("vijay", 65),
+    Student("jagdish", 40),
+    Student("zoya", 120),
+    Student("veera", "abc"), 
 ]
 
 print("--- Student Results ---")
